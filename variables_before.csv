@@ -1,0 +1,16 @@
+﻿Variable,Role,Label,Conversion,Special considerations
+CPI inflation,Outcome,n/a,"Annual % change in the price level, used as is","Main outcome. Contains energy, food, rent, and so on."
+SPI,Outcome,n/a,% change in the annual average,Weekly data averaged to annual. Check the base-year changes and how far back the series goes. Covers wheat and other food items.
+Policy rate,Influencer,Partial lever (was Lever),Point change,"Changed because the SBP is treated as independent. Measures actions, not stance."
+GST rate,Influencer,Lever,Point change,"Rates change rarely, so many years will be 0 and the correlation will be unstable."
+Customs duty rate,Influencer,Lever,Point change,"Specify the series, such as the average applied rate. Same few-changes issue."
+Income tax rate,Influencer,Lever,Point change,"Specify the series, such as the top slab rate. Same few-changes issue."
+Subsidies (% of GDP),Influencer,Lever,Point change,"A share of GDP moves with the GDP denominator as well as the budget decision, and the data records the outcome of the lever rather than the lever itself."
+Minimum wage (national),Influencer,Lever,% change,"Check that you have a national series, since provinces set their own. It changes about once a year, so there is little variation."
+Money supply,Influencer,Partial lever,% change,"Shaped by SBP policy, government borrowing, and bank lending."
+Exchange rate (PKR/USD),Influencer,Partial lever,% change,Overlaps with reserves and with PKR-converted commodity prices.
+World commodity prices ,Influencer,Not a lever,% change of the annual average PKR index,"The PKR series equals the USD index times the exchange rate, so it will correlate with the exchange rate by construction. Choose one index, such as food or a broad one."
+Population growth rate,Influencer,Not a lever,Used as is,"Near-constant, so it serves as a ""no-signal"" baseline."
+Rainfall,Influencer,Not a lever,Deviation from the long-run average,"As a agriculture affecting variable, shown most clearly in spi."
+Floods,Influencer,Not a lever,Used as is (damage or affected area),"The 2022 floods make a single extreme year, so included in outliers."
+GDP,Influencer,Not a lever,Used as rate,"As a direct and indirect influencer, with other variables affecting it"
